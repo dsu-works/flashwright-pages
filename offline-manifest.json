@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261226.fa118f8d",
-    "commit": "fa118f8d6de4c7f6c1287d4a5b796866013e7025",
+    "version": "0.1.0-dev+20261226.8010b553",
+    "commit": "8010b553646b4e31d8b0684117dc2e82be29d194",
     "channel": "development",
-    "buildTime": "2026-12-26T19:26:51.691Z",
-    "digest": "52495535540fe499d1d58edddecdf638c201ebdbb540ca98687c38821d720b91"
+    "buildTime": "2026-12-26T20:17:22.278Z",
+    "digest": "5b9e99df4b73fbdbf9377ab47c514761f59d0aa9ba81b8a6736cd8628ff1ba54"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-4V9uks7-.js",
-      "sha256": "5dd929d07ff454f80e5330170a786ab3450f1e3936e334170f6f09c34b55f9b5",
+      "path": "assets/OfflineDetailsView-Ba48iYBe.js",
+      "sha256": "032401df6ace2ad97de625267de523640452c370a78a92da807d986fe53e6d82",
       "size": 1631
-    },
-    {
-      "path": "assets/index-CGvuuCWv.js",
-      "sha256": "7def288cf8621e128baea06b0594e8138faf674bdec3ad201988ddd66027c04d",
-      "size": 776871
     },
     {
       "path": "assets/index-DMWHyIai.css",
       "sha256": "b07a0dea853572d10230d9c5660dc97c27878fc1b95d16707f44b7427a1f4bfb",
       "size": 36950
+    },
+    {
+      "path": "assets/index-DeXQr6kk.js",
+      "sha256": "a876619bc7aa0a2b66e609b5fca3c6d774d4bc531cad383e7ad88846eb7915f9",
+      "size": 776871
     },
     {
       "path": "favicon.svg",
@@ -40,7 +40,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "e060450df8b7a60a70d13260a6afb5f0987c024f7b800f7a154a425d97a846ad",
+      "sha256": "c28e2e508aa65d9abf4de4bca55ecdf4da6da3c673e092d8c94a3a23fa80c58c",
       "size": 582
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "56dfd3aa63708be59cb95787eeb3646575d836fefb0ce1d944f3caf60ae5e54d",
+      "sha256": "87056ee45f7af903c24401c13ea64c317fa2ac1f34eaf6f3284e1f9b368ae7be",
       "size": 174
     }
   ]
