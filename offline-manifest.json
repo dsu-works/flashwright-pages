@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261226.cde2d72b",
-    "commit": "cde2d72bdc7ee8d49da253da9e37b8889cc2ef7a",
+    "version": "0.1.0-dev+20261226.64d875a1",
+    "commit": "64d875a1cc05cbb45016e49eb60986118f20161f",
     "channel": "development",
-    "buildTime": "2026-12-26T08:10:40.473Z",
-    "digest": "04794234f0f91dff8f16b23b69d6cebda177fcddd192865d0fb0a4a38f10b0ab"
+    "buildTime": "2026-12-26T08:27:43.011Z",
+    "digest": "77ea9e8559cd9fe08de8c4fc3b7a4ced50311169ea2918c07d9de6c085244d54"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-dZyUG2PJ.js",
-      "sha256": "7e41c5d1b8e7ef56045c6953e16d6eed8d3de08146546eb5cd03f295f27a67d4",
+      "path": "assets/OfflineDetailsView-DtZUys2x.js",
+      "sha256": "52f1e5936ff9678b9444fba659a2b0ff011dd05036c6d9985385055c54fb44f0",
       "size": 1631
     },
     {
-      "path": "assets/index-BnNK9M-6.css",
-      "sha256": "26641d1ed3a548a7f47576db940fee0e142c6e4c78b88f526dfa618fc304e6e1",
-      "size": 23060
+      "path": "assets/index-D0Oi0Vvh.js",
+      "sha256": "46cbf7d6bd7c0e69666ec3d8ee08f0437d2320bee2e7ede0fe066352ad86f04a",
+      "size": 730083
     },
     {
-      "path": "assets/index-CBmvB3-o.js",
-      "sha256": "4dad0c29ba2906287b496207f3f28b6b71abbd7f2ff088598c8cdde4c7374938",
-      "size": 648294
+      "path": "assets/index-DC5gjVL8.css",
+      "sha256": "ec15c87ca71f49e5496e4c0de6e3e45274266c19c1c7fb21e67ab22a24ab1d4f",
+      "size": 24252
     },
     {
       "path": "favicon.svg",
@@ -40,7 +40,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "14166804f8f67397a1ad8360863e8bcc0301bb051adfae77cdd804c1a2e0b3f2",
+      "sha256": "e14cffd9df11aea8e44746bebe92b5c28a780c6e595840744630f21162b5f847",
       "size": 582
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "b18bd0215febc74480e21e42d09efe1829f6afe7e176480e80472bd3847c4a93",
+      "sha256": "bd2c4319d16f6e281ded8ef9410c72f06a95c0f86bf6d53587466e96781946c6",
       "size": 174
     }
   ]
