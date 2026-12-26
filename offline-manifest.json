@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261226.0fe42eb0",
-    "commit": "0fe42eb08ae5f490d0a563807bb00b57f2525b54",
+    "version": "0.1.0-dev+20261226.5dc3e34a",
+    "commit": "5dc3e34ab1e373f34767c123a6bea7e1406aa0b7",
     "channel": "development",
-    "buildTime": "2026-12-26T13:11:13.192Z",
-    "digest": "c501b3e7f64b32a30a4ae62777ae043b0bc25cbe19bb9eadbdbc71455d28276c"
+    "buildTime": "2026-12-26T13:47:49.763Z",
+    "digest": "3f5cecb5b00ea9e01a5425d5da2389d11dc13bfd0be888c3a7b90bfe4a967ab7"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-39Sl6sJ3.js",
-      "sha256": "990a2764b3031a84dd5cb868654f328ec963894d828df318288f69b57762eb27",
+      "path": "assets/OfflineDetailsView-C3Q4Dg70.js",
+      "sha256": "35a9dd30aeff795707e481dcd6947fe99e4229dbc51cbddea9bf9017b53f297d",
       "size": 1631
     },
     {
-      "path": "assets/index-CU2OGEIg.css",
-      "sha256": "fe87c83a821e223bf0a655f0d36b108b3262d866546f2663396e019cde337e45",
-      "size": 33167
+      "path": "assets/index-DMWHyIai.css",
+      "sha256": "b07a0dea853572d10230d9c5660dc97c27878fc1b95d16707f44b7427a1f4bfb",
+      "size": 36950
     },
     {
-      "path": "assets/index-DhYTXF3n.js",
-      "sha256": "f9d429ae4f5240ec8217f990c6748b02e17be4a55a91d577beb8b683f847cfcd",
-      "size": 733922
+      "path": "assets/index-FLLVNg6P.js",
+      "sha256": "d68fa5d3b54f94ff6e61aa3457f54a7a2049a9bebb2fd5fa86af8706e93b9b75",
+      "size": 761117
     },
     {
       "path": "favicon.svg",
@@ -40,7 +40,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "39b46464e53e82fb1d7a415ed8305a1338d4879ee08fc702eed10418a18df15d",
+      "sha256": "f3c762e538530e95e26c17fdac144bf8a333b88b3d5a2c8af08bb0475269fed1",
       "size": 582
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "5f192cad579edbee031a49a9253581f20096c1bae2e1c0d31a6a53388a674e68",
+      "sha256": "77af05c676c5d1665e19de1d986ceda982fcf905d3e221c57c618f0132531121",
       "size": 174
     }
   ]
