@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "build": {
+    "version": "0.1.0-dev+8b973ef4",
+    "commit": "8b973ef4198302a44e5bde1a584568f4bd028963",
+    "channel": "development",
+    "buildTime": "2026-12-26T03:45:08.935Z",
+    "digest": "2a4868b9c6026ec28661df8ca087620a344d03ee63c9d4c5f292b390c65bad4b"
+  },
+  "assets": [
+    {
+      "path": "assets/OfflineDetailsView-Cqv-R5Ne.js",
+      "sha256": "d7322f1db43f7e9cda0fc002ad6a026ea80a334655494131a2c0bcb5f7f50b58",
+      "size": 1631
+    },
+    {
+      "path": "assets/index-B5xONP05.js",
+      "sha256": "aad6d81bb2acd30279a64a7581cd983cc7301a9a345decf392a18810226e527f",
+      "size": 595421
+    },
+    {
+      "path": "assets/index-BWUnlOu8.css",
+      "sha256": "be91eb0fee33530dd7a3cf75fe237df76f974c5060f0927a53d1fa10e7c2ae6a",
+      "size": 18496
+    },
+    {
+      "path": "favicon.svg",
+      "sha256": "8dbdeb36403cce6b226928f0b3d1358de3232c9425e7a338d20676ea029ab992",
+      "size": 348
+    },
+    {
+      "path": "icon-192.png",
+      "sha256": "c4612698b3374aebb7cbebdb935953524d74392db0c08b12e9c9dc3aa386cbae",
+      "size": 811
+    },
+    {
+      "path": "icon-512.png",
+      "sha256": "80d45663de9f4fd232044f62e2e8e1736f3335508efa1d2464185f413d8c685b",
+      "size": 3178
+    },
+    {
+      "path": "index.html",
+      "sha256": "27a9a8c2807cf0fea5b37fd6fb73ce923b77b3589a126261ef2678b46ed2b0f4",
+      "size": 596
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "56b614db463da7a50322efaa2ef6001b15ce4bce5a08b1bbd8b5db078cee5a2a",
+      "size": 673
+    },
+    {
+      "path": "version.json",
+      "sha256": "485572fec0a1b3afa423c73581c8b436a3d3ad429e058cc7dc5cc4f0e84313ea",
+      "size": 165
+    }
+  ]
+}
