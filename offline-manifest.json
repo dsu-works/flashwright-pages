@@ -1,32 +1,57 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261228.9561f4e0",
-    "commit": "9561f4e0d283ae76058f2ccd9ac9b8f750c18c9b",
+    "version": "0.1.0-dev+20261228.d50f3f2b",
+    "commit": "d50f3f2bd6446661e76c8b73d168f049e163d9b8",
     "channel": "development",
-    "buildTime": "2026-12-28T05:45:24.624Z",
-    "digest": "f4a098cb1853f2704ecddce755ff590e92f37a8a6dff1d75ba40abcd520c5f81"
+    "buildTime": "2026-12-28T06:04:27.596Z",
+    "digest": "91f9d872ee656e59fac54214a40a64a3ebfaeaeb027275f0f6601cf37de77a15"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-B4vx178U.js",
-      "sha256": "5a1cc5fd915a75c2713726fdda3b674663dd6cab264706ef1775fc5084e4895f",
+      "path": "assets/FlashwrightSlabMono-CxlJavmY.woff2",
+      "sha256": "f64be8559a5a7303ecd9da46b8737f79743073645d8f5288f580766cc83deaec",
+      "size": 13412
+    },
+    {
+      "path": "assets/InterVariable-DiVDrmQJ.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "size": 352240
+    },
+    {
+      "path": "assets/OfflineDetailsView-Bf-u3mD0.js",
+      "sha256": "645dfa2ca9e04ee50f146f5b9204b72be65ffe713048adc661d871c5bb9b1047",
       "size": 1631
     },
     {
-      "path": "assets/index-DsEuAkY6.css",
-      "sha256": "3c5f440f4995f54c3755734a87ff9cea45550f556186e248c6a64fb3dc7d69f3",
-      "size": 41076
+      "path": "assets/index-CRjO-uCI.js",
+      "sha256": "47ea5703b8fbdcc78d41262b10bf48b186eeaca7d027afaeffeb4a5cb8d33f81",
+      "size": 903691
     },
     {
-      "path": "assets/index-Dts2-S4M.js",
-      "sha256": "050a84a4bfa535feb3e6834b4e877d07b1c7712f77f083c2a08c05ea8ab16213",
-      "size": 903691
+      "path": "assets/index-CvW5qBYN.css",
+      "sha256": "c50e5dbcf005e6acc435603eae01fdf71a9d37d6bfe60889dfc7696d8c14ae31",
+      "size": 41432
     },
     {
       "path": "favicon.svg",
       "sha256": "8dbdeb36403cce6b226928f0b3d1358de3232c9425e7a338d20676ea029ab992",
       "size": 348
+    },
+    {
+      "path": "fonts/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "size": 4380
+    },
+    {
+      "path": "fonts/Iosevka-LICENSE.txt",
+      "sha256": "ff2d9cbefd347992429b8d23a0eddba73a45ad502f81147d9be52b2e2557e373",
+      "size": 4488
+    },
+    {
+      "path": "fonts/NOTICE.txt",
+      "sha256": "c650180929ed3dc6ea69c6799a6d25f9b2c1987c19f963822c777a6e16b3d226",
+      "size": 551
     },
     {
       "path": "icon-192.png",
@@ -40,7 +65,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "866dea32871666e040ad1bc4f7aeba9abe5e7c82cf58ab7b438f064d7c86e5c1",
+      "sha256": "f4fe30e071d0cd74c1b1d4c3b151397c53ce7b47395ec7bd99016a99c16af5cd",
       "size": 582
     },
     {
@@ -50,7 +75,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "3d228e199c01c52f6a0e50bf55ef6258397366383b4295546fee09320d40fe4e",
+      "sha256": "aebd361bdfa74be10b7a4dbb3fbf13be0e49138858bcb6ebc6402b916b03de87",
       "size": 174
     }
   ]
