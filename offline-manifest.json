@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261228.d50f3f2b",
-    "commit": "d50f3f2bd6446661e76c8b73d168f049e163d9b8",
+    "version": "0.1.0-dev+20261228.91807200",
+    "commit": "918072006fccf3ff498bde2e621fe03167189b59",
     "channel": "development",
-    "buildTime": "2026-12-28T06:04:27.596Z",
-    "digest": "91f9d872ee656e59fac54214a40a64a3ebfaeaeb027275f0f6601cf37de77a15"
+    "buildTime": "2026-12-28T06:13:44.265Z",
+    "digest": "d9c83e2b29c6cf2298d72586ea29056b1c23c6f9ac2cc97590864d8284d3044e"
   },
   "assets": [
     {
@@ -19,13 +19,13 @@
       "size": 352240
     },
     {
-      "path": "assets/OfflineDetailsView-Bf-u3mD0.js",
-      "sha256": "645dfa2ca9e04ee50f146f5b9204b72be65ffe713048adc661d871c5bb9b1047",
+      "path": "assets/OfflineDetailsView-vED_bo5Q.js",
+      "sha256": "e2a1c674de8154d7e14bd060f39f951ac6d91bf2d8e8f5f1840a1d971e20b311",
       "size": 1631
     },
     {
-      "path": "assets/index-CRjO-uCI.js",
-      "sha256": "47ea5703b8fbdcc78d41262b10bf48b186eeaca7d027afaeffeb4a5cb8d33f81",
+      "path": "assets/index-2pG-a9Y_.js",
+      "sha256": "1224d39bfce8dc5f864259e6d9b94042b05f29fe42a3969cee8a764cd50f8986",
       "size": 903691
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "f4fe30e071d0cd74c1b1d4c3b151397c53ce7b47395ec7bd99016a99c16af5cd",
+      "sha256": "666fd283a9c1c09b5a6fcff8b920be6b93c6962b9bd0ffb6c8be3613225a3e50",
       "size": 582
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "aebd361bdfa74be10b7a4dbb3fbf13be0e49138858bcb6ebc6402b916b03de87",
+      "sha256": "cb1fa048aaa2800cb8b08e0a97ea4e6fb1d3b45f269d5218c261611b7addf649",
       "size": 174
     }
   ]
