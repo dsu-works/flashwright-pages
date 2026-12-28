@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261228.d62cf246",
-    "commit": "d62cf2469db3ad5f34a8f8720ad8ea0afc51b6c2",
+    "version": "0.1.0-dev+20261228.03df3f70",
+    "commit": "03df3f705ed773609b08968e50a0e2332216e12f",
     "channel": "development",
-    "buildTime": "2026-12-28T04:17:30.380Z",
-    "digest": "51d8eaf906bbe850657b29cbc054def0c79961021f2514c7b2011b16924d9d71"
+    "buildTime": "2026-12-28T04:34:08.013Z",
+    "digest": "ff34d54c21e3b00ec10c1a70bebb666841d95dece337dc8d5b2176f444518ff6"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-12J2VhzI.js",
-      "sha256": "daa84c7be54baf049dae268be9dfca7f00f031bf27d17f39390e13ac00f74ad7",
+      "path": "assets/OfflineDetailsView-sveor-9M.js",
+      "sha256": "677077734d5b747d593d2c6b0b3d3e57461dc576eab2b10742bc38141fb95370",
       "size": 1631
     },
     {
-      "path": "assets/index-BiQ0gRIO.js",
-      "sha256": "faf102164750929fc7c73ddb326372dda45d6f46d347037e9190ac034382cd6e",
-      "size": 891190
+      "path": "assets/index-Cwrv_Bon.js",
+      "sha256": "a4bd91b902d98181fe57770aaa33cd1cbe5e388d2024963e6940adb26c00fbc6",
+      "size": 902164
     },
     {
-      "path": "assets/index-DCKwj--Z.css",
-      "sha256": "79970d4e43f09c639bc23ff11043dbd35697979fe4754d55dd8cfc45bd53e858",
-      "size": 39856
+      "path": "assets/index-kCvfD8LW.css",
+      "sha256": "c470715a9b20d09f1f420ac3f943bc5dc2df2414db25351526d3d83d5fe67038",
+      "size": 40659
     },
     {
       "path": "favicon.svg",
@@ -40,7 +40,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "fc2cb9cf85df6053e5821ef99a045e898693674ee924713176d5142100a70738",
+      "sha256": "a95845477d68d0cff3392da11069c432135512994695bf100270c20e5eb0736b",
       "size": 582
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "90a80d7aea8d1c73d797b6c1bd86826f1da2f498f8f2380cbd17b7f5c94024cb",
+      "sha256": "1631bc232658cf04a43764adfc136ae3dc2f821f630654b392b2f54cafdb4318",
       "size": 174
     }
   ]
