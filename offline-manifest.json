@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261228.03df3f70",
-    "commit": "03df3f705ed773609b08968e50a0e2332216e12f",
+    "version": "0.1.0-dev+20261228.1d721c46",
+    "commit": "1d721c468050ce2c5bc092bce1aceaed06419669",
     "channel": "development",
-    "buildTime": "2026-12-28T04:34:08.013Z",
-    "digest": "ff34d54c21e3b00ec10c1a70bebb666841d95dece337dc8d5b2176f444518ff6"
+    "buildTime": "2026-12-28T04:53:07.967Z",
+    "digest": "59315491002ee179c4c2b28f7b4d6fa69b993e574e2bee4f869993ed76cc5fc2"
   },
   "assets": [
     {
-      "path": "assets/OfflineDetailsView-sveor-9M.js",
-      "sha256": "677077734d5b747d593d2c6b0b3d3e57461dc576eab2b10742bc38141fb95370",
+      "path": "assets/OfflineDetailsView-D7G23hWJ.js",
+      "sha256": "6dddd8c447610665ed3c45ebd44e9263d492629eb04cea06ff88c51a10b541b2",
       "size": 1631
     },
     {
-      "path": "assets/index-Cwrv_Bon.js",
-      "sha256": "a4bd91b902d98181fe57770aaa33cd1cbe5e388d2024963e6940adb26c00fbc6",
-      "size": 902164
+      "path": "assets/index-CH6sj4Mj.js",
+      "sha256": "9c7a9eda7808014b7ab4f38117ff8cd1215e6b7b772c130909b87a824c4d099c",
+      "size": 903450
     },
     {
-      "path": "assets/index-kCvfD8LW.css",
-      "sha256": "c470715a9b20d09f1f420ac3f943bc5dc2df2414db25351526d3d83d5fe67038",
-      "size": 40659
+      "path": "assets/index-DsEuAkY6.css",
+      "sha256": "3c5f440f4995f54c3755734a87ff9cea45550f556186e248c6a64fb3dc7d69f3",
+      "size": 41076
     },
     {
       "path": "favicon.svg",
@@ -40,7 +40,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "a95845477d68d0cff3392da11069c432135512994695bf100270c20e5eb0736b",
+      "sha256": "5c60f4acc936fefc945e670f3671d68b0f48003be73acfd86bbe1eff2d9616c6",
       "size": 582
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "1631bc232658cf04a43764adfc136ae3dc2f821f630654b392b2f54cafdb4318",
+      "sha256": "ad79c29fa25c843a86f6df19b43d51f96bc93819743647e8b072bfe4e8c2deb4",
       "size": 174
     }
   ]
