@@ -1,13 +1,18 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261228.431",
-    "commit": "30fd4cbdb39e4c213784c815a132fd2c07d3760a",
+    "version": "0.1.0-dev+20261230.450",
+    "commit": "e53937fee5775d747da4a676c1818bbad8901314",
     "channel": "development",
-    "buildTime": "2026-12-28T12:24:19.720Z",
-    "digest": "8c48bc602d1b3edccc6105ad897b88d36e4bbe98d332adbfdeaa10f85e2a10dd"
+    "buildTime": "2026-12-30T01:28:12.794Z",
+    "digest": "669d8e40798e78b816f6500e9e13092530beadcef6b2770521abbdc8fe4f029e"
   },
   "assets": [
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "sha256": "bfa8b69d4de2990957c1ce9311bc27f4a252f6f2b11d335a46f6499c57279ff5",
+      "size": 2633
+    },
     {
       "path": "assets/FlashwrightSlabMono-CxlJavmY.woff2",
       "sha256": "f64be8559a5a7303ecd9da46b8737f79743073645d8f5288f580766cc83deaec",
@@ -19,19 +24,19 @@
       "size": 352240
     },
     {
-      "path": "assets/OfflineDetailsView-jXgOsTob.js",
-      "sha256": "d7e47dfed6df2277df3320c53578aaefc4e8fa96fbea440e99b46b3263cc458e",
+      "path": "assets/OfflineDetailsView-BUfRNvxJ.js",
+      "sha256": "755729dac6508d39d74e5b18fa457d264bd0bfeb1255836ea5b64f5a29553af8",
       "size": 1631
     },
     {
-      "path": "assets/index-B_QCJvTH.css",
-      "sha256": "3d4b0e24900bb983a4e662443d77589383480fb0bb41e91f6d3447082e9e0622",
-      "size": 42713
+      "path": "assets/index-BEC8mFso.js",
+      "sha256": "35218f43daeef3110dbcb53e537b601719ef71c3f7229e9f9be0a9a920e3dee4",
+      "size": 1035193
     },
     {
-      "path": "assets/index-DtBT0rNC.js",
-      "sha256": "24e6224505083150a91f2a6faa27131d42b30d715cb4500484699eb5911bdd30",
-      "size": 914108
+      "path": "assets/index-BfQYaRd2.css",
+      "sha256": "1934de51fbab1b9219cf41224127900a5b59aef533ac572ab152423b058b5f6e",
+      "size": 42919
     },
     {
       "path": "favicon.svg",
@@ -65,7 +70,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "1232992bcb2b027b93d37229f162e0fc8559c095c28e295cc3296f6dfa8bbd1e",
+      "sha256": "6dc31ca6b124a2ca391243db4ef478dde4c80a9a011a1713dd18cf3cf1431a62",
       "size": 582
     },
     {
@@ -75,7 +80,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "1f3c7b325a78a298e218f84d41002b71780f81a8e7512f8afe0a783503b14103",
+      "sha256": "14933012fd30235651354502fdba704c295f027271a98638951d57b1d21051fd",
       "size": 224
     }
   ]
