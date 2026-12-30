@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0-dev+20261230.489",
-  "buildTime": "2026-12-30T14:35:02.485Z",
-  "commit": "b218cf3f3270a60fed986e81522db659dc359c97",
+  "version": "0.1.0-dev+20261230.491",
+  "buildTime": "2026-12-30T15:07:38.338Z",
+  "commit": "d86617d0482129c46c46fdfdf04ccbd41570cdbb",
   "channel": "development",
   "versionDate": "20261230",
-  "buildSequence": "489"
+  "buildSequence": "491"
 }
