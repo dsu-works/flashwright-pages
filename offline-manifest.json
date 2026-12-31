@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "build": {
-    "version": "0.1.0-dev+20261231.512",
-    "commit": "9aa8b2a5390cff3bfb21a37694600c89b33e4caa",
+    "version": "0.1.0-dev+20261231.514",
+    "commit": "4f650461e117ff69249ca9f6e4ee6dacd63cdc03",
     "channel": "development",
-    "buildTime": "2026-12-31T04:51:38.534Z",
-    "digest": "d5e27147f62a3e90cd2e5df0fa4ce02b0d2232421a2737f1ee71cc3d3393109b"
+    "buildTime": "2026-12-31T05:09:35.269Z",
+    "digest": "ba252ab7e9a34150db06af57b30c310c0f86369d406169f2b0b489107ad974c1"
   },
   "assets": [
     {
@@ -24,19 +24,19 @@
       "size": 352240
     },
     {
-      "path": "assets/OfflineDetailsView-D44PEgl-.js",
-      "sha256": "d2ad059f2b9e29d4ad6f76316032c70e0692c1c33ea1717c63b6e448535d6e9c",
+      "path": "assets/OfflineDetailsView-B-GPc2bm.js",
+      "sha256": "25480c906f4d69ca28d17db73d8a9fc5d197e0d1ca16cf13a698e6a68281b003",
       "size": 1631
+    },
+    {
+      "path": "assets/index-Bj8C-vim.js",
+      "sha256": "28499e5d36af7bcc1c3334a96dc1cb4580c25e666a408a2fcf9fd7dadc8701e5",
+      "size": 1131220
     },
     {
       "path": "assets/index-CVl4UuoB.css",
       "sha256": "e23ff9db330eaf4e93070b8cbfabd20ed7b30570fe764fd9a444108dbb96cba2",
       "size": 48146
-    },
-    {
-      "path": "assets/index-UPTVSSsV.js",
-      "sha256": "afee152a0c348a3cb43fb02543a6994e42048f80d98a6b5e6fb8a39a2d2978a8",
-      "size": 1131220
     },
     {
       "path": "favicon.svg",
@@ -70,7 +70,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "7a8fb68f6086b4717e339ddd2a1b760f51478cb1fb777c6fe60f408bad0002a8",
+      "sha256": "b614c51c98949492b5572b67c899f9704f82a1b10fe30ff8f2def37dd70c4b91",
       "size": 582
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "7881e14d90729eca1433d4ca0b93278d961167712d051b2a96693eda699e67ad",
+      "sha256": "f924f6cee5b384e73e7806a471477f33593f5dd5e35c3a644bb6d7aa4266cded",
       "size": 224
     }
   ]
